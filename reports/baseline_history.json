@@ -1,0 +1,240 @@
+{
+    "source": "places.sqlite",
+    "total_visits": 9,
+    "unique_urls": 9,
+    "total_navigation_chains": 4,
+    "navigation_chains": [
+        {
+            "root_visit_id": 1,
+            "status": "complete",
+            "unresolved_parent_id": null,
+            "visit_count": 1,
+            "visits": [
+                {
+                    "visit_id": 1,
+                    "url": "file:///usr/share/kali-defaults/web/homepage.html",
+                    "title": "Kali Linux",
+                    "visit_type": 1,
+                    "visit_type_name": "LINK",
+                    "from_visit": 0,
+                    "timestamp_utc": "2026-12-08T11:16:55.428977+00:00"
+                }
+            ]
+        },
+        {
+            "root_visit_id": 2,
+            "status": "complete",
+            "unresolved_parent_id": null,
+            "visit_count": 2,
+            "visits": [
+                {
+                    "visit_id": 2,
+                    "url": "http://example.com/",
+                    "title": null,
+                    "visit_type": 2,
+                    "visit_type_name": "TYPED",
+                    "from_visit": 0,
+                    "timestamp_utc": "2026-12-08T11:18:01.364962+00:00"
+                },
+                {
+                    "visit_id": 3,
+                    "url": "https://example.com/",
+                    "title": "Example Domain",
+                    "visit_type": 5,
+                    "visit_type_name": "REDIRECT_PERMANENT",
+                    "from_visit": 2,
+                    "timestamp_utc": "2026-12-08T11:18:01.463493+00:00"
+                }
+            ]
+        },
+        {
+            "root_visit_id": 4,
+            "status": "complete",
+            "unresolved_parent_id": null,
+            "visit_count": 3,
+            "visits": [
+                {
+                    "visit_id": 4,
+                    "url": "http://python.org/",
+                    "title": null,
+                    "visit_type": 2,
+                    "visit_type_name": "TYPED",
+                    "from_visit": 0,
+                    "timestamp_utc": "2026-12-08T11:18:17.734783+00:00"
+                },
+                {
+                    "visit_id": 5,
+                    "url": "https://python.org/",
+                    "title": null,
+                    "visit_type": 5,
+                    "visit_type_name": "REDIRECT_PERMANENT",
+                    "from_visit": 4,
+                    "timestamp_utc": "2026-12-08T11:18:17.789497+00:00"
+                },
+                {
+                    "visit_id": 6,
+                    "url": "https://www.python.org/",
+                    "title": "Welcome to Python.org",
+                    "visit_type": 5,
+                    "visit_type_name": "REDIRECT_PERMANENT",
+                    "from_visit": 5,
+                    "timestamp_utc": "2026-12-08T11:18:17.890397+00:00"
+                }
+            ]
+        },
+        {
+            "root_visit_id": 7,
+            "status": "complete",
+            "unresolved_parent_id": null,
+            "visit_count": 3,
+            "visits": [
+                {
+                    "visit_id": 7,
+                    "url": "http://wikipedia.org/",
+                    "title": null,
+                    "visit_type": 2,
+                    "visit_type_name": "TYPED",
+                    "from_visit": 0,
+                    "timestamp_utc": "2026-12-08T11:18:28.384834+00:00"
+                },
+                {
+                    "visit_id": 8,
+                    "url": "https://wikipedia.org/",
+                    "title": null,
+                    "visit_type": 5,
+                    "visit_type_name": "REDIRECT_PERMANENT",
+                    "from_visit": 7,
+                    "timestamp_utc": "2026-12-08T11:18:28.698334+00:00"
+                },
+                {
+                    "visit_id": 9,
+                    "url": "https://www.wikipedia.org/",
+                    "title": "Wikipedia",
+                    "visit_type": 5,
+                    "visit_type_name": "REDIRECT_PERMANENT",
+                    "from_visit": 8,
+                    "timestamp_utc": "2026-12-08T11:18:28.865330+00:00"
+                }
+            ]
+        }
+    ],
+    "visits": [
+        {
+            "visit_id": 1,
+            "place_id": 1,
+            "url": "file:///usr/share/kali-defaults/web/homepage.html",
+            "title": "Kali Linux",
+            "visit_date_raw": 1796728615428977,
+            "visit_time_utc": "2026-12-08T11:16:55.428977+00:00",
+            "visit_type": 1,
+            "visit_type_name": "LINK",
+            "from_visit": 0,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 2,
+            "place_id": 10,
+            "url": "http://example.com/",
+            "title": null,
+            "visit_date_raw": 1796728681364962,
+            "visit_time_utc": "2026-12-08T11:18:01.364962+00:00",
+            "visit_type": 2,
+            "visit_type_name": "TYPED",
+            "from_visit": 0,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 3,
+            "place_id": 11,
+            "url": "https://example.com/",
+            "title": "Example Domain",
+            "visit_date_raw": 1796728681463493,
+            "visit_time_utc": "2026-12-08T11:18:01.463493+00:00",
+            "visit_type": 5,
+            "visit_type_name": "REDIRECT_PERMANENT",
+            "from_visit": 2,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 4,
+            "place_id": 12,
+            "url": "http://python.org/",
+            "title": null,
+            "visit_date_raw": 1796728697734783,
+            "visit_time_utc": "2026-12-08T11:18:17.734783+00:00",
+            "visit_type": 2,
+            "visit_type_name": "TYPED",
+            "from_visit": 0,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 5,
+            "place_id": 13,
+            "url": "https://python.org/",
+            "title": null,
+            "visit_date_raw": 1796728697789497,
+            "visit_time_utc": "2026-12-08T11:18:17.789497+00:00",
+            "visit_type": 5,
+            "visit_type_name": "REDIRECT_PERMANENT",
+            "from_visit": 4,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 6,
+            "place_id": 14,
+            "url": "https://www.python.org/",
+            "title": "Welcome to Python.org",
+            "visit_date_raw": 1796728697890397,
+            "visit_time_utc": "2026-12-08T11:18:17.890397+00:00",
+            "visit_type": 5,
+            "visit_type_name": "REDIRECT_PERMANENT",
+            "from_visit": 5,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 7,
+            "place_id": 15,
+            "url": "http://wikipedia.org/",
+            "title": null,
+            "visit_date_raw": 1796728708384834,
+            "visit_time_utc": "2026-12-08T11:18:28.384834+00:00",
+            "visit_type": 2,
+            "visit_type_name": "TYPED",
+            "from_visit": 0,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 8,
+            "place_id": 16,
+            "url": "https://wikipedia.org/",
+            "title": null,
+            "visit_date_raw": 1796728708698334,
+            "visit_time_utc": "2026-12-08T11:18:28.698334+00:00",
+            "visit_type": 5,
+            "visit_type_name": "REDIRECT_PERMANENT",
+            "from_visit": 7,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 9,
+            "place_id": 17,
+            "url": "https://www.wikipedia.org/",
+            "title": "Wikipedia",
+            "visit_date_raw": 1796728708865330,
+            "visit_time_utc": "2026-12-08T11:18:28.865330+00:00",
+            "visit_type": 5,
+            "visit_type_name": "REDIRECT_PERMANENT",
+            "from_visit": 8,
+            "session": 0,
+            "source": 0
+        }
+    ]
+}

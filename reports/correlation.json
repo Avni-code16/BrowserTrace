@@ -1,0 +1,55 @@
+{
+    "history_domains": [
+        "www.reddit.com",
+        "www.wikipedia.org",
+        "www.youtube.com"
+    ],
+    "cookie_domains": [
+        "doubleclick.net",
+        "google.co.in",
+        "google.com",
+        "reddit.com",
+        "rlcdn.com",
+        "wikipedia.org",
+        "www.google.com",
+        "www.reddit.com",
+        "www.wikipedia.org",
+        "youtube.com"
+    ],
+    "matching_domains": [
+        {
+            "history_host": "www.reddit.com",
+            "cookie_domain": "reddit.com",
+            "relationship": "DOMAIN_MATCH"
+        },
+        {
+            "history_host": "www.reddit.com",
+            "cookie_domain": "www.reddit.com",
+            "relationship": "DOMAIN_MATCH"
+        },
+        {
+            "history_host": "www.wikipedia.org",
+            "cookie_domain": "wikipedia.org",
+            "relationship": "DOMAIN_MATCH"
+        },
+        {
+            "history_host": "www.wikipedia.org",
+            "cookie_domain": "www.wikipedia.org",
+            "relationship": "DOMAIN_MATCH"
+        },
+        {
+            "history_host": "www.youtube.com",
+            "cookie_domain": "youtube.com",
+            "relationship": "DOMAIN_MATCH"
+        }
+    ],
+    "history_domains_without_matching_cookies": [],
+    "cookie_domains_without_matching_history": [
+        "doubleclick.net",
+        "google.co.in",
+        "google.com",
+        "rlcdn.com",
+        "www.google.com"
+    ],
+    "interpretation": "Domain matches indicate overlapping browser artifacts. They do not independently establish direct user navigation or prove deletion or tampering."
+}

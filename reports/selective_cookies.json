@@ -1,0 +1,117 @@
+{
+    "source": "cookies.sqlite",
+    "total_cookies": 6,
+    "unique_hosts": 3,
+    "host_summary": [
+        {
+            "host": ".wikipedia.org",
+            "cookie_count": 2
+        },
+        {
+            "host": "wikipedia.org",
+            "cookie_count": 2
+        },
+        {
+            "host": "www.wikipedia.org",
+            "cookie_count": 2
+        }
+    ],
+    "cookies": [
+        {
+            "cookie_id": 2,
+            "name": "WMF-Last-Access-Global",
+            "host": ".wikipedia.org",
+            "path": "/",
+            "expiry_raw": 1799471232,
+            "expiry_utc": "2027-01-09T05:07:12+00:00",
+            "creation_time_raw": 1796728708697448,
+            "creation_time_utc": "2026-12-08T11:18:28.697448+00:00",
+            "last_accessed_raw": 1796728708697448,
+            "last_accessed_utc": "2026-12-08T11:18:28.697448+00:00",
+            "is_secure": true,
+            "is_http_only": true,
+            "same_site_raw": 256,
+            "is_partitioned": false
+        },
+        {
+            "cookie_id": 7,
+            "name": "WMF-Uniq",
+            "host": ".wikipedia.org",
+            "path": "/",
+            "expiry_raw": 1828241866,
+            "expiry_utc": "2027-12-08T04:57:46+00:00",
+            "creation_time_raw": 1796728708697725,
+            "creation_time_utc": "2026-12-08T11:18:28.697725+00:00",
+            "last_accessed_raw": 1796728708854578,
+            "last_accessed_utc": "2026-12-08T11:18:28.854578+00:00",
+            "is_secure": true,
+            "is_http_only": true,
+            "same_site_raw": 0,
+            "is_partitioned": false
+        },
+        {
+            "cookie_id": 3,
+            "name": "NetworkProbeLimit",
+            "host": "wikipedia.org",
+            "path": "/",
+            "expiry_raw": 1796732308,
+            "expiry_utc": "2026-12-08T12:18:28+00:00",
+            "creation_time_raw": 1796728708697684,
+            "creation_time_utc": "2026-12-08T11:18:28.697684+00:00",
+            "last_accessed_raw": 1796728708697684,
+            "last_accessed_utc": "2026-12-08T11:18:28.697684+00:00",
+            "is_secure": true,
+            "is_http_only": false,
+            "same_site_raw": 0,
+            "is_partitioned": false
+        },
+        {
+            "cookie_id": 1,
+            "name": "WMF-Last-Access",
+            "host": "wikipedia.org",
+            "path": "/",
+            "expiry_raw": 1799471232,
+            "expiry_utc": "2027-01-09T05:07:12+00:00",
+            "creation_time_raw": 1796728708697157,
+            "creation_time_utc": "2026-12-08T11:18:28.697157+00:00",
+            "last_accessed_raw": 1796728708697157,
+            "last_accessed_utc": "2026-12-08T11:18:28.697157+00:00",
+            "is_secure": true,
+            "is_http_only": true,
+            "same_site_raw": 256,
+            "is_partitioned": false
+        },
+        {
+            "cookie_id": 6,
+            "name": "NetworkProbeLimit",
+            "host": "www.wikipedia.org",
+            "path": "/",
+            "expiry_raw": 1796732308,
+            "expiry_utc": "2026-12-08T12:18:28+00:00",
+            "creation_time_raw": 1796728708854464,
+            "creation_time_utc": "2026-12-08T11:18:28.854464+00:00",
+            "last_accessed_raw": 1796728708854464,
+            "last_accessed_utc": "2026-12-08T11:18:28.854464+00:00",
+            "is_secure": true,
+            "is_http_only": false,
+            "same_site_raw": 0,
+            "is_partitioned": false
+        },
+        {
+            "cookie_id": 5,
+            "name": "WMF-Last-Access",
+            "host": "www.wikipedia.org",
+            "path": "/",
+            "expiry_raw": 1799470666,
+            "expiry_utc": "2027-01-09T04:57:46+00:00",
+            "creation_time_raw": 1796728708854282,
+            "creation_time_utc": "2026-12-08T11:18:28.854282+00:00",
+            "last_accessed_raw": 1796728708854282,
+            "last_accessed_utc": "2026-12-08T11:18:28.854282+00:00",
+            "is_secure": true,
+            "is_http_only": true,
+            "same_site_raw": 256,
+            "is_partitioned": false
+        }
+    ]
+}

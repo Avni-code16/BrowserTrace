@@ -1,0 +1,196 @@
+{
+    "source": "places.sqlite",
+    "total_visits": 7,
+    "unique_urls": 6,
+    "total_navigation_chains": 4,
+    "navigation_chains": [
+        {
+            "root_visit_id": 1,
+            "status": "complete",
+            "unresolved_parent_id": null,
+            "visit_count": 1,
+            "visits": [
+                {
+                    "visit_id": 1,
+                    "url": "file:///usr/share/kali-defaults/web/homepage.html",
+                    "title": "Kali Linux",
+                    "visit_type": 1,
+                    "visit_type_name": "LINK",
+                    "from_visit": 0,
+                    "timestamp_utc": "2026-12-08T12:58:21.035908+00:00"
+                }
+            ]
+        },
+        {
+            "root_visit_id": 2,
+            "status": "complete",
+            "unresolved_parent_id": null,
+            "visit_count": 3,
+            "visits": [
+                {
+                    "visit_id": 2,
+                    "url": "https://www.youtube.com/",
+                    "title": "YouTube",
+                    "visit_type": 2,
+                    "visit_type_name": "TYPED",
+                    "from_visit": 0,
+                    "timestamp_utc": "2026-12-08T12:58:36.721023+00:00"
+                },
+                {
+                    "visit_id": 3,
+                    "url": "https://www.youtube.com/?themeRefresh=1",
+                    "title": "YouTube",
+                    "visit_type": 1,
+                    "visit_type_name": "LINK",
+                    "from_visit": 2,
+                    "timestamp_utc": "2026-12-08T12:58:39.902713+00:00"
+                },
+                {
+                    "visit_id": 5,
+                    "url": "https://www.youtube.com/",
+                    "title": "YouTube",
+                    "visit_type": 1,
+                    "visit_type_name": "LINK",
+                    "from_visit": 3,
+                    "timestamp_utc": "2026-12-08T12:58:50.050735+00:00"
+                }
+            ]
+        },
+        {
+            "root_visit_id": 4,
+            "status": "complete",
+            "unresolved_parent_id": null,
+            "visit_count": 2,
+            "visits": [
+                {
+                    "visit_id": 4,
+                    "url": "https://www.reddit.com/",
+                    "title": "Reddit",
+                    "visit_type": 2,
+                    "visit_type_name": "TYPED",
+                    "from_visit": 0,
+                    "timestamp_utc": "2026-12-08T12:58:49.453943+00:00"
+                },
+                {
+                    "visit_id": 6,
+                    "url": "https://www.reddit.com/?solution=62fb1297f148f00c62fb1297f148f00c&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331c8b7afba6266717acd0cda4c923dc7ea&jsc_orig_r=",
+                    "title": "Reddit - The heart of the internet",
+                    "visit_type": 1,
+                    "visit_type_name": "LINK",
+                    "from_visit": 4,
+                    "timestamp_utc": "2026-12-08T12:58:50.315525+00:00"
+                }
+            ]
+        },
+        {
+            "root_visit_id": 7,
+            "status": "complete",
+            "unresolved_parent_id": null,
+            "visit_count": 1,
+            "visits": [
+                {
+                    "visit_id": 7,
+                    "url": "https://www.wikipedia.org/",
+                    "title": "Wikipedia",
+                    "visit_type": 2,
+                    "visit_type_name": "TYPED",
+                    "from_visit": 0,
+                    "timestamp_utc": "2026-12-08T12:58:55.764723+00:00"
+                }
+            ]
+        }
+    ],
+    "visits": [
+        {
+            "visit_id": 1,
+            "place_id": 1,
+            "url": "file:///usr/share/kali-defaults/web/homepage.html",
+            "title": "Kali Linux",
+            "visit_date_raw": 1796734701035908,
+            "visit_time_utc": "2026-12-08T12:58:21.035908+00:00",
+            "visit_type": 1,
+            "visit_type_name": "LINK",
+            "from_visit": 0,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 2,
+            "place_id": 10,
+            "url": "https://www.youtube.com/",
+            "title": "YouTube",
+            "visit_date_raw": 1796734716721023,
+            "visit_time_utc": "2026-12-08T12:58:36.721023+00:00",
+            "visit_type": 2,
+            "visit_type_name": "TYPED",
+            "from_visit": 0,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 3,
+            "place_id": 11,
+            "url": "https://www.youtube.com/?themeRefresh=1",
+            "title": "YouTube",
+            "visit_date_raw": 1796734719902713,
+            "visit_time_utc": "2026-12-08T12:58:39.902713+00:00",
+            "visit_type": 1,
+            "visit_type_name": "LINK",
+            "from_visit": 2,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 4,
+            "place_id": 12,
+            "url": "https://www.reddit.com/",
+            "title": "Reddit",
+            "visit_date_raw": 1796734729453943,
+            "visit_time_utc": "2026-12-08T12:58:49.453943+00:00",
+            "visit_type": 2,
+            "visit_type_name": "TYPED",
+            "from_visit": 0,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 5,
+            "place_id": 10,
+            "url": "https://www.youtube.com/",
+            "title": "YouTube",
+            "visit_date_raw": 1796734730050735,
+            "visit_time_utc": "2026-12-08T12:58:50.050735+00:00",
+            "visit_type": 1,
+            "visit_type_name": "LINK",
+            "from_visit": 3,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 6,
+            "place_id": 13,
+            "url": "https://www.reddit.com/?solution=62fb1297f148f00c62fb1297f148f00c&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331c8b7afba6266717acd0cda4c923dc7ea&jsc_orig_r=",
+            "title": "Reddit - The heart of the internet",
+            "visit_date_raw": 1796734730315525,
+            "visit_time_utc": "2026-12-08T12:58:50.315525+00:00",
+            "visit_type": 1,
+            "visit_type_name": "LINK",
+            "from_visit": 4,
+            "session": 0,
+            "source": 0
+        },
+        {
+            "visit_id": 7,
+            "place_id": 14,
+            "url": "https://www.wikipedia.org/",
+            "title": "Wikipedia",
+            "visit_date_raw": 1796734735764723,
+            "visit_time_utc": "2026-12-08T12:58:55.764723+00:00",
+            "visit_type": 2,
+            "visit_type_name": "TYPED",
+            "from_visit": 0,
+            "session": 0,
+            "source": 0
+        }
+    ]
+}

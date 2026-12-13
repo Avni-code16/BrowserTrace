@@ -1,0 +1,28 @@
+# Firefox profiles and private browser data
+profiles/
+
+# Raw forensic evidence databases
+evidence/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Credentials and environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git temporary files
+*.tmp
