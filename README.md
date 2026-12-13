@@ -9,6 +9,10 @@ It extracts browsing history, cookie metadata and favicon associations from Fire
 
 The framework generates structured JSON reports to support browser forensic examination.
 
+## System Architecture
+
+<img width="1268" height="1804" alt="image" src="https://github.com/user-attachments/assets/afdc0ea9-e99f-43a4-b3dc-d071ca2b69b2" />
+
 ## 2. Features
 
 - **Evidence Acquisition:** Copies selected Firefox SQLite databases and available sidecar files.
